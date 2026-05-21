@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZYUMMY | Diseñados para impresionar</title>
+
+    <!-- TIPOGRAFÍAS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background-color:#fff7f9;
+            color:#5a2d3d;
+        }
+
+        /* HEADER */
+
+        header{
+            background:linear-gradient(135deg,#ffd6e5,#ffffff,#ffb3c6);
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        header img{
+            width:230px;
+            margin-bottom:20px;
+        }
+
+        header h1{
+            font-family:'Great Vibes', cursive;
+            font-size:95px;
+            color:#c9184a;
+        }
+
+        header p{
+            font-size:24px;
+            color:#8d304f;
+            font-style:italic;
+        }
+
+        /* MENÚ */
+
+        nav{
+            background-color:#c9184a;
+            padding:18px;
+            text-align:center;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:18px;
+            font-size:18px;
+            font-weight:500;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ffd6e5;
+        }
+
+        /* HERO */
+
+        .hero{
+            text-align:center;
+            padding:100px 20px;
+
+            background-image:
+            linear-gradient(rgba(255,255,255,0.7),rgba(255,255,255,0.7)),
+            url('https://images.unsplash.com/photo-1559622214-f8a9850965bb?q=80&w=1400&auto=format&fit=crop');
+
+            background-size:cover;
+            background-position:center;
+        }
+
+        .hero h2{
+            font-family:'Great Vibes', cursive;
+            font-size:75px;
+            color:#c9184a;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:900px;
+            margin:auto;
+            font-size:22px;
+            line-height:1.9;
+        }
+
+        .hero button{
+            margin-top:35px;
+            padding:18px 38px;
+            border:none;
+            background:linear-gradient(to right,#ff4d6d,#c9184a);
+            color:white;
+            border-radius:50px;
+            font-size:18px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .hero button:hover{
+            transform:scale(1.08);
+        }
+
+        section{
+            padding:90px 40px;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:45px;
+            color:#c9184a;
+            font-size:55px;
+            font-family:'Great Vibes', cursive;
+            font-weight:normal;
+        }
+
+        /* TARJETAS */
+
+        .contenedor{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:35px;
+        }
+
+        .card{
+            background:white;
+            width:330px;
+            border-radius:25px;
+            overflow:hidden;
+            box-shadow:0 8px 20px rgba(0,0,0,0.12);
+            transition:0.4s;
+        }
+
+        .card:hover{
+            transform:translateY(-12px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            text-align:center;
+            margin:20px 0;
+            color:#c9184a;
+            font-size:32px;
+            font-family:'Great Vibes', cursive;
+        }
+
+        .card p{
+            padding:0 20px 30px;
+            text-align:center;
+            line-height:1.8;
+        }
+
+        /* OBJETIVO */
+
+        .objetivo{
+            background:linear-gradient(to right,#ffe5ec,#fff0f3);
+            border-radius:30px;
+            max-width:1100px;
+            margin:auto;
+            padding:55px;
+            text-align:center;
+        }
+
+        .objetivo p{
+            font-size:22px;
+            line-height:2;
+        }
+
+        /* SPOT */
+
+        .spot{
+            text-align:center;
+            background-color:#fff0f5;
+        }
+
+        .spot img{
+            width:90%;
+            max-width:950px;
+            border-radius:30px;
+            margin-top:35px;
+        }
+
+        .spot p{
+            max-width:950px;
+            margin:auto;
+            font-size:22px;
+            line-height:1.9;
+        }
+
+        /* PEDIDOS */
+
+        .pedido{
+            text-align:center;
+            background:linear-gradient(to right,#ffccd5,#fff0f3);
+        }
+
+        .pedido button{
+            margin-top:35px;
+            padding:20px 45px;
+            border:none;
+            background:linear-gradient(to right,#ff4d6d,#c9184a);
+            color:white;
+            border-radius:50px;
+            font-size:22px;
+            cursor:pointer;
+        }
+
+        /* REDES */
+
+        .redes{
+            text-align:center;
+        }
+
+        .redes a{
+            display:inline-block;
+            margin:15px;
+            padding:16px 28px;
+            background:linear-gradient(to right,#ff4d6d,#c9184a);
+            color:white;
+            border-radius:50px;
+            text-decoration:none;
+            font-size:18px;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background-color:#c9184a;
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        footer h3{
+            font-family:'Great Vibes', cursive;
+            font-size:60px;
+        }
+
+        .logo-footer img{
+            width:170px;
+            margin-top:30px;
+            background:white;
+            padding:10px;
+            border-radius:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <img src="c:\Users\Estudiante\Downloads\YUMMY-removebg-preview.png" width="150">
+
+        <h1>ZYUMMY</h1>
+
+        <p>“Diseñados para impresionar” ✨</p>
+
+    </header>
+
+    <!-- MENÚ -->
+
+    <nav>
+
+        <a href="#inicio">Inicio</a>
+        <a href="#pasteles">Pasteles</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="#domicilios">Domicilios</a>
+        <a href="#objetivo">Nosotros</a>
+        <a href="#redes">Redes</a>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+
+        <h2>Postres que enamoran</h2>
+
+        <p>
+            En ZYUMMY transformamos cada celebración en una experiencia elegante,
+            dulce e inolvidable. Diseñamos postres personalizados con una estética
+            premium pensada para sorprender.
+        </p>
+
+        <button onclick="document.getElementById('pasteles').scrollIntoView();">
+            Ver productos
+        </button>
+
+    </section>
+
+    <!-- PASTELES -->
+
+    <section id="pasteles">
+
+        <h2>Pasteles personalizados</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Diseños exclusivos</h3>
+
+                <p>
+                    Creamos pasteles únicos para cumpleaños,
+                    bodas y celebraciones especiales.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Postres premium</h3>
+
+                <p>
+                    Sabores deliciosos y decoraciones modernas
+                    diseñadas para impresionar.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BEBIDAS -->
+
+    <section id="bebidas">
+
+        <h2>Bebidas especiales</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Jugos naturales</h3>
+
+                <p>
+                    Preparados con frutas frescas y sabores tropicales.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Malteadas aesthetic</h3>
+
+                <p>
+                    Bebidas cremosas y visualmente irresistibles.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OBJETIVO -->
+
+    <section id="objetivo">
+
+        <h2>Nuestro objetivo</h2>
+
+        <div class="objetivo">
+
+            <p>
+                Nuestro objetivo es crear experiencias dulces que mezclen
+                sabor, diseño y elegancia.
+            </p>
+
+            <br>
+
+            <p>
+                En ZYUMMY cada detalle está pensado para hacer sentir
+                especial a cada cliente.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SPOT -->
+
+    <section class="spot">
+
+        <h2>Spot perfecto para fotos ✨</h2>
+
+        <p>
+            Nuestro espacio aesthetic en tonos rosados y blancos
+            está diseñado para que disfrutes y captures momentos únicos.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop">
+
+    </section>
+
+    <!-- DOMICILIOS -->
+
+    <section class="pedido" id="domicilios">
+
+        <h2>Pedidos a domicilio</h2>
+
+        <p style="font-size:22px;">
+            Llevamos nuestros productos hasta tu puerta.
+        </p>
+
+        <button onclick="window.location.href='https://wa.me/123456789';">
+
+            Pedir ahora
+
+        </button>
+
+    </section>
+
+    <!-- REDES -->
+
+    <section class="redes" id="redes">
+
+        <h2>Síguenos</h2>
+
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>ZYUMMY</h3>
+
+        <p>Diseñados para impresionar ✨</p>
+
+        <div class="logo-footer">
+
+            <img src="c:\Users\Estudiante\Downloads\YUMMY-removebg-preview.png" width="150">
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+
+
